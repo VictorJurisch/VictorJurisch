@@ -22,18 +22,6 @@ Tenho foco em **arquitetura de software, segurança, escalabilidade** e no uso e
 
 ---
 
-## 💼 Experiência Profissional
-
-### **EPAMIG — Empresa de Pesquisa Agropecuária de Minas Gerais**
-**Desenvolvedor Web Full-Stack** *(Fábrica de Software — ASTI/AINF)* | `Set 2024 – Atual`
-- Desenvolvimento e manutenção de sistemas corporativos em produção (portais de gestão estudantil, gestão documental arquivística, gestão de bolsas e plataforma de eventos/certificados) utilizando **React, Next.js, PHP (Yii2) e MySQL**.
-- Implementação de controle de acesso baseado em papéis (**RBAC**), trilhas de auditoria, fluxos de aprovação documental e módulos financeiros.
-- Modelagem relacional e controle de versão seguro de migrações de banco de dados com **Flyway**.
-- Prototipagem de interfaces e fluxos de navegação no **Figma**, conduzindo validações com usuários finais.
-- Otimização do ciclo de desenvolvimento e deploy utilizando **Git**, **Docker/Coolify** e ferramentas de **IA**.
-
----
-
 ## 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Tecnologias | Link |
