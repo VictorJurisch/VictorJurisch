@@ -38,9 +38,8 @@ Tenho foco em **arquitetura de software, segurança, escalabilidade** e no uso e
 
 | Projeto | Descrição | Tecnologias | Link |
 | :--- | :--- | :--- | :---: |
-| **Sistema de Estudos** | Aplicação web para organização de estudos, rotina acadêmica e acompanhamento de disciplinas. | `Web` `JavaScript` `HTML/CSS` | [Repositório](https://github.com/VictorJurisch/sistema_estudos) |
+
 | **Sistemas Corporativos (EPAMIG)** | Portais internos em produção com RBAC, auditoria, gestão documental e emissão de certificados *(código privado)*. | `Next.js` `React` `PHP` `Yii2` `MySQL` `Flyway` | 🔒 *Privado* |
-| **[Nome do Projeto 3]** | *Adicione aqui outro projeto público seu (ex: app D&D em PHP, API em Python/Java ou projeto mobile).* | `PHP` `MySQL` | [Repositório](https://github.com/VictorJurisch) |
 
 ---
 
@@ -87,9 +86,4 @@ Tenho foco em **arquitetura de software, segurança, escalabilidade** e no uso e
 
 ---
 
-## 📊 Estatísticas no GitHub
 
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=VictorJurisch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorJurisch&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
